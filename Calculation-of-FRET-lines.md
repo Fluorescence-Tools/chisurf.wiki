@@ -1,14 +1,16 @@
 # Overview
 
-A FRET line is a projection of a parameterized model to a set of single-molecule FRET observables. Such FRET experiment typically jointly determined the fluorescence weighted average lifetime of the donor in the presence of an acceptor and the FRET efficiency, E, for every molecule. Next, a multidimensional frequency histogram of these parameters integrates the detected particles. Often, such histograms are called MFD histograms. 
-
-
+A FRET line is a projection of a parameterized model to a set of single-molecule FRET observables. In an MFD FRET experiments the fluorescence weighted average lifetime of the donor in the presence of an acceptor and the FRET efficiency, E, are jointly determined for every molecule. Next, a multidimensional frequency histogram of these parameters integrates the detected particles. Often, such histograms are called MFD histograms. A FRET line can be used to relate the parameters of MFD histograms.
 
 ## Calculation via ChiSurf
 
-A FRET line describes the relationships among the FRET efficiency, E, and the fluorescence weighted average lifetime for the change of a given parameter of a model function. Here, we will make use of the scripting capabilities of ChiSurf to generate a FRET line for a worm-like-chain model, WLC-model. In ChiSurf such FRET lines are calculated the most straightforward way by first creating a new "fit" with the model of interest. Thus, the first step is to load a "dummy" dataset and by creating a new "fit" using the model of interest as shown in the Figure below.
+A FRET line can describe the relationships among the FRET efficiency, E, and the fluorescence weighted average lifetime for the change of a given parameter of a model function. Here, we will make use of the scripting capabilities of ChiSurf to generate a FRET line for a worm-like-chain model, WLC-model. In ChiSurf such FRET lines are calculated the most straightforward way by first creating a new "fit" with the model of interest. Thus, the first step is to load a "dummy" dataset and by creating a new "fit" using the model of interest as shown in the Figure below.
 
-Next, adjust all parameters of the model. In this tutorial, ChiSurf will exclusively calculate the FRET lines based on the distribution of the fluorescence lifetimes. Hence, nuisance parameters as the time shift, the non-fluorescence background, etc., will not contribute. In the given an example the fraction of FRET inactive molecules "dOnly" is initially 0.2. Change this value to zero. Next, enable the console of ChiSurf for access to the scripting capabilities. On the figure above the console is shown in the lower part of the window.
+![Creating a dummy fit to calculate a FRET line](https://github.com/Fluorescence-Tools/ChiSurf/blob/master/docs/notebooks/img/171019_FRET_line_01.png)
+
+Next, adjust all the parameters of the model. In this tutorial, ChiSurf will exclusively calculate the FRET lines based on the distribution of the fluorescence lifetimes. Hence, nuisance parameters as the time shift, the non-fluorescence background, etc., will not contribute. In the given an example the fraction of FRET inactive molecules "dOnly" is initially 0.2. Change this value to zero. Next, enable the console of ChiSurf for access to the scripting capabilities. On the figure above the console is shown in the lower part of the window.
+
+![Varying model parameters to generate a FRET line](https://github.com/Fluorescence-Tools/ChiSurf/blob/master/docs/notebooks/img/171019_FRET_line_02.png)
 
 Finally, paste the script below into the console. This script will iteratively change the 'length' parameter of the WLC-model and gathers the fluorescence weighted average lifetime and the FRET efficiency in the arrays fl and fe.
 
@@ -97,4 +99,4 @@ p.plot(dynamic_tau, dynamic_fret)
 p.plot(static_tau, static_fret)
 ```
 
-The python script shown above generates two FRET lines, a static and a dynamic FRET line. The figure below displays these FRET lines as blue and green line, respectively.
+The python script shown above generates two FRET lines, a static and a dynamic FRET line (see: [FRET lines jupyter notebook](https://github.com/Fluorescence-Tools/ChiSurf/blob/master/notebooks/fret_lines.ipynb))
