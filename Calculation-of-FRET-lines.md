@@ -99,4 +99,4 @@ p.plot(dynamic_tau, dynamic_fret)
 p.plot(static_tau, static_fret)
 ```
 
-The python script shown above generates two FRET lines, a static and a dynamic FRET line (see: [FRET lines jupyter notebook](https://github.com/Fluorescence-Tools/ChiSurf/blob/master/notebooks/fret_lines.ipynb))
+The python script shown above generates two FRET lines, a static and a dynamic FRET line (see: [FRET lines jupyter notebook](https://github.com/Fluorescence-Tools/ChiSurf/blob/master/docs/notebooks/fret_lines.ipynb)
