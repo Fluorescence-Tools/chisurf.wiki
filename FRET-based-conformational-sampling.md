@@ -192,7 +192,15 @@ Above, most important is the parameter 'movemap', which defines the flexible ami
 3. Open the prepared structure in ChiSurf. Select as an "experiment" the Modelling option. Next, select as "setup" PDB and click on "add data" to open the prepared PDB file.
 4. Select the PDB file in the dataset window and select as model "ProteinMC" and click on "add fit" (see figure below).
 
+![ProteinMC fit](https://github.com/Fluorescence-Tools/ChiSurf/blob/master/docs/pictures/protein_mc/01_select_experiment.png)
 
+5. Now, either manually prepare the JSON input file and make sure that all the input files correspond to actucal path switch to the "Analysis window" and click on the "load" button next to the Settings label on the top. In case you do not have a template JSON file for your structure, click on the save button next to the load button on the top of the analysis window to save a JSON file. 
+
+6. In the "fitting" window to the right there are two plots: Trajectory plot and MolView. In the trajectory plot there are four subplots that can be used to analyze the simulation. RMSD displays the RMSD of the trajectory with respect to the first structure. dRMSD plots the RMSD with respect to the previous structure. Energy is the total energy of the MC steps. "FRET" displays the energy of the FRET potential. To check if the movemap matches your expectation switch to the MolView plot. The protein will be colored according to the movemap (red fexible, blue rigid). In the plot window you can use the CMD line entry to pass PyMOl commands to the MolView plot.
+
+7. In the Simulation box of the analysis window click on "start" to begin the sampling. The sampling will run indefintely till you click on stop and will write continously conformations to the harddisk.
+
+8. Click on the checkbox "RMSD" to calculate the RMSD and dRMSD of the structures. Click on 3D to load structures into the MolView plot. For productive runs 
 
 # Command line
 Two 
