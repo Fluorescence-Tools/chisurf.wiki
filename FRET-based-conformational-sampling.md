@@ -34,9 +34,150 @@ The structure sampling of ChiSurf uses JSON files to save configurations and par
 
 ## Inputs
 
-The experimental FRET constrains are 
-https://github.com/Fluorescence-Tools/Olga/blob/master/doc/JSON Types%20and%20Parameters.docx
-The user interface
+The experimental FRET constraints are described in the repository of the software Olga [Olga](https://github.com/Fluorescence-Tools/Olga/blob/master/doc/JSON Types%20and%20Parameters.docx). 
+
+Below is an example file for the protein GABARAP
+```JSON
+{
+    "Distances": {
+        "7_62": {
+            "Forster_radius": 52.0,
+            "distance": 35.2,
+            "distance_type": "RDAMean",
+            "error_neg": 5.0,
+            "error_pos": 5.0,
+            "position1_name": "7",
+            "position2_name": "62"
+        },
+        "13_62": {
+            "Forster_radius": 52.0,
+            "distance": 32.1,
+            "distance_type": "RDAMean",
+            "error_neg": 5.0,
+            "error_pos": 5.0,
+            "position1_name": "13",
+            "position2_name": "62"
+        },
+        "7_73": {
+            "Forster_radius": 52.0,
+            "distance": 36.6,
+            "distance_type": "RDAMean",
+            "error_neg": 5.0,
+            "error_pos": 5.0,
+            "position1_name": "7",
+            "position2_name": "73"
+        }		
+    },
+    "Positions": {
+        "7": {
+            "atom_name": "CB",
+            "chain_identifier": "A",
+            "linker_length": 20.0,
+            "linker_width": 4.5,
+            "radius1": 5.0,
+            "radius2": 0.0,
+            "radius3": 0.0,
+            "residue_name": "GLU",
+            "residue_seq_number": 7,
+            "simulation_grid_resolution": 0.5,
+            "simulation_type": "AV1"
+        },
+        "13": {
+            "atom_name": "CB",
+            "chain_identifier": "A",
+            "linker_length": 20.0,
+            "linker_width": 4.5,
+            "radius1": 5.0,
+            "radius2": 0.0,
+            "radius3": 0.0,
+            "residue_name": "LYS",
+            "residue_seq_number": 13,
+            "simulation_grid_resolution": 0.5,
+            "simulation_type": "AV1"
+        },
+        "62": {
+            "atom_name": "CB",
+            "chain_identifier": "A",
+            "linker_length": 20.0,
+            "linker_width": 4.5,
+            "radius1": 5.0,
+            "radius2": 0.0,
+            "radius3": 0.0,
+            "residue_name": "PHE",
+            "residue_seq_number": 62,
+            "simulation_grid_resolution": 0.5,
+            "simulation_type": "AV1"
+        },
+        "73": {
+            "atom_name": "CB",
+            "chain_identifier": "A",
+            "linker_length": 20.0,
+            "linker_width": 4.5,
+            "radius1": 5.0,
+            "radius2": 0.0,
+            "radius3": 0.0,
+            "residue_name": "GLU",
+            "residue_seq_number": 73,
+            "simulation_grid_resolution": 0.5,
+            "simulation_type": "AV1"
+        }
+    }
+}
+```
+
+Like the input file defining the FRET constraints the simulation parameters are stored in a JSON file.
+```JSON
+{
+    "av_number_protein_mc": 100,
+    "do_av_steepest_descent": false,
+    "fps_file": "/home/tpeulen/projects/gabarap/01_data/eTCSPC/distance_labeling_open.fps.json",
+    "kt": 1.5,
+    "ktAv": 0.5,
+    "mc_mode": "av_mc",
+    "movemap": [
+        1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0,  0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0,
+        1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0,
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 
+        0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
+    ],
+    "number_of_moving_aa": 1,
+    "pChi": 0.01,
+    "pOmega": 0.0,
+    "pPhi": 0.7,
+    "pPsi": 0.3,
+    "pdb_nOut": 1,
+    "potentials": [
+        {
+            "name": "Clash-Potential",
+            "weight": 0.03125
+        }
+    ],
+    "save_filename": "/home/tpeulen/projects/gabarap/02_sampling/open/eTCSPC/run_6.h5",
+    "scale": 0.025
+}
+```
+Above, most important is the parameter 'movemap', which defines the flexible amino acids. 
+
+
+| Parameter | Meaning | Options / example | Type |
+|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|----------------------|
+| av_number_protein_mc | The number of MC steps between the FRET MC steps | minimum 1 | int |
+| do_av_steepest_descent | If true only improvements in FRET are accepted moves | true or false | boolean |
+| fps_file | The JSON file containing the FRET constraints (mandatory of "av_mc" mode) optional for simple MC | path and filename of FPS JSON file | string |
+| kt | Scaling factor for all MC energy terms  (mandatory) |  | float |
+| ktAv | Scaling factor for all AV energy term (mandatory) |  | float |
+| mc_mode | Determined the type of the MC simulation. "simple_mc" means only conformational sampling without FRET MC. "av_mc" biases the simulations towards conformations in agreement with the experimental data. | "simple_mc", "av_mc" | string |
+| movemap | A list containing positive floats. The float numbers are proportional to the probability of choosing an amino-acid and changing its dihedral angle. The sum of the numbers is normalized to unity | float in the range [0, inf) | list of float |
+| number_of_moving_aa | Number of amino acids whose dihedral angle are changed at each MC step. A value of 1 means that one AA is change per MC step, 2 means two AA, etc. (recommended 1) | 1 | int |
+| pChi | Probability the the chi angle (side chain) is changed) | 0.1 | float |
+| pOmega | Probability the the omega angle is changed (recommended 0) | 0.0 | float |
+| pPhi | Probability the the phi angle is changed (recommended 0) | 0.7 | float |
+| pPsi | Probability the the psi angle is changed (recommended 0) | 0.3 | float |
+| pdb_nOut | Only every pbd_nOut MC steps are written out to a file | 1 | positive int |
+| potentials | A list of potentials with corresponding weights | See detailed description below | list of dictionaries |
+| save_filename | The filename to which the trajectory is written. The software write hdf5 files in MDTraj format. | "output.h5" | string |
+
 
 # User interface
 
