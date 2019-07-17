@@ -32,4 +32,14 @@
 
 ## Rotational times
 
+| Parameter name | Abbreviation | Description | Type | Recommendation |
+|------------------------------------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|----------------------------------------------------------------------------------------------------------------------------------------|
+| Number of rotational times | add / del | By clicking on add or del a rotational time can be added to the fluorescence decay | NA | The number of rotational times should be adapted to the noise of the measurements. |
+| Polarization of the fluorescence decay | VM, VV, VH | The selector determines the type of the polarization of the fluorescence decay in a single photon excitation experiment. VM refers to vertical excitation and magic angle detection (default), VV vertical excitation vertical detection, VH vertical excitation and horizontal detection. | Selector | The parameter should be adapted to the experimental settings. |
+| Fundamental anisotropy of the dye | r0 | The fundamental anisotropy is the anistropy  | float | Normally, this parameter is known for the used dyes and fixed. |
+| G-factor of the experimental setup | g | Describes the relative sensitivity of the setup to detect vertically or parallel polarized light. | float | This parameter should be determined by separate experiments for a given setup. |
+| Parameters describing the anisotropy mixing in an microscope objective | l1 and l2 | This parameter describes the mixing of VV and VH as it may happen in a microscope objective. For details: Koshioka, M.; Saski, K.; Masuhara, H.; Appl Spectrosc. 1995, 49, 224-228 | float | This parameter should be determined by separate experiments for a given setup. In ensemble spectrometers both are usually set to zero. |
+| Rotational correlation time of component i | rho_i | The rotational correlation time of the component i in the anistropy decay. The total anisotropy decay is a amplitude b_i weighted sum of the individual components. | float | Not used in VM measurements, can be delete in VM to decrease the number of optimized parameters) |
+| Amplitude of component i in the anisotropy decay | b_i | The amplitudes are normalized and sum up to r0 | float | Not used in VM measurements, can be delete in VM to decrease the number of optimized parameters) |
+
 
