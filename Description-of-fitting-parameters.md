@@ -1,4 +1,4 @@
-
+# General fluorescence parameters
 ## Convolution parameters
 
 | Parameter name | Abbreviation | Description | Type | Recommendation |
