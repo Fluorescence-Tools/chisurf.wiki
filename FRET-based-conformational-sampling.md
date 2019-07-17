@@ -179,7 +179,20 @@ Above, most important is the parameter 'movemap', which defines the flexible ami
 | save_filename | The filename to which the trajectory is written. The software write hdf5 files in MDTraj format. | "output.h5" | string |
 
 
+
 # User interface
+
+## Preparing the protein structure
+
+1. The protein structure should be complete without missing loops. Use for instance [modeller](https://salilab.org/modeller/) to fill gaps a protein structure.
+2. ChiSurf expects the structure to be protonated and the hydrogen atoms to be named according to the PARSE force field. Prepare the protein structure with filled loops with [PDB2PQR](http://nbcr-222.ucsd.edu/pdb2pqr_2.0.0/) to assure that the naming scheme matches to what ChiSurf expects and save the structure as a PDB file.
+
+## Open the prepared protein structure 
+
+3. Open the prepared structure in ChiSurf. Select as an "experiment" the Modelling option. Next, select as "setup" PDB and click on "add data" to open the prepared PDB file.
+4. Select the PDB file in the dataset window and select as model "ProteinMC" and click on "add fit" (see figure below).
+
+
 
 # Command line
 Two 
