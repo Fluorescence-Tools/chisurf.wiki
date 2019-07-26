@@ -1,10 +1,17 @@
 Below you find video tutorials for ChiSurf for the following use-cases
 
-## 1. Overview, loading data, and creating fits
+## 1. Introduction
 
 [ChiSurf tutorial 1.01: Overview, loading data, creating fits](https://youtu.be/rtllur-jUag)
 
 ***
+
+[ChiSurf tutorial 1.02: Analysis of fluorescence decays](https://youtu.be/rtllur-jUag)
+  * TCSPC data formats
+  * Load an example data set
+  * Correction parameters
+  * Analysis by multi exponential decay
+  * Save the analysis
 
 ## 2. Global fitting of
 
