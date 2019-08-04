@@ -2,7 +2,7 @@ Below you find video tutorials for ChiSurf for the following use-cases
 
 ## 1. Introduction
 
-[ChiSurf tutorial 1.01: Overview, loading data, creating fits](https://youtu.be/rtllur-jUag)
+[ChiSurf tutorial 1.01: Overview, loading data, creating fits](https://youtu.be/qa4UQnhO-8M)
  * Loading files
  * Selecting a model
  * Creating a fit
